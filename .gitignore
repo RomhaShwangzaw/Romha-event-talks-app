@@ -1,0 +1,7 @@
+node_modules
+.env
+npm-debug.log
+
+# Gemini files
+.gemini/
+finance-news-today.txt
